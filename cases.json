@@ -158,5 +158,16 @@
     "repeats": 3,
     "timeout": 1500,
     "note": "constructed: renames in a second process while open_dataset() runs, plus the reprexes from the tickets linked on the thread (#31796, #32315)"
+  },
+  {
+    "issue": 44147,
+    "script": "scripts/GH-44147.py",
+    "reported_on": "Windows",
+    "reported_version": "17.0.0",
+    "reported_version_note": "assumed: latest release when reported on 2024-09-17",
+    "extra": ["pandas", "psutil"],
+    "only_on": ["Windows", "Linux"],
+    "timeout": 1500,
+    "note": "constructed: the issue has no code, only screenshots; 1 GB CSV where the reporter had 3.5 GB"
   }
 ]
